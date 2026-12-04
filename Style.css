@@ -1,0 +1,156 @@
+.relative {
+  position: relative;
+} 
+
+.absolute {
+  position: absolute;
+}
+
+img {
+	float:center;
+	z-index:-1;
+}
+h1 {
+	font-weight: bold;
+	font-size:24px;
+}
+
+
+h2 {
+	font-weight:bold;
+}
+
+h3 {
+	font-weight: bold;
+}
+
+body {
+	background-color:#DCE4EA;
+	
+	
+}
+
+li {
+	background:#D98C91;
+	padding:2px;
+	font-size:24px;
+	
+}
+
+p {
+	background:white;
+	padding:2px;
+	font-size:24px;
+}
+
+article {
+	background:white;
+	padding:2px;
+	font-size:24px;
+}
+
+nav {
+	padding:12px;
+	background-color:yellow;
+	color:yellow;
+}
+
+.openingImages {
+	background-color:grey;
+	padding: 2px;
+}
+
+/* this is the source for the two columes of my page 30/11/2026 https://www.w3schools.com/howto/howto_css_two_columns.asp */
+
+.column {
+  float: left;
+  width: 50%;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+
+.navbar {
+  width: 100%;
+  background-color: #555;
+  overflow: auto;
+}
+
+
+.navbar a {
+  float: left;
+  text-align: center;
+  padding: 6px;
+  color: white;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+.navbar a:hover {
+  background-color: #000;
+}
+
+.supweps {
+	background-color:#579760;
+}
+
+.refrences {
+	background:#dc9760;
+	
+	
+}
+
+
+.warbonds {
+	background-color:#d390fe;
+	
+	
+}
+.home {
+	background-color:#379dfe;
+	
+}
+.automaton {
+	
+	background:red;
+}
+
+.illuminate {
+	background:purple;
+}
+
+.terminade {
+	background:green;
+}
+
+.opening {
+	background:#3703fe;
+	
+}
+
+
+/* this was taken from W3 schools 02/12/2026 https://www.w3schools.com/css/css_image_transparency.asp*/
+div.background {
+  background: url(images/Helldiversbackground.jpg) repeat;
+  border: 2px solid black;
+  width:100%;
+  height:100%;
+  float:right;
+}
+
+div.transbox {
+  margin: 30px;
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid black;
+}
+
+div.transbox p {
+  margin: 5%;
+  font-weight: bold;
+  color: #000000;
+}
